@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">My First App</string>
+    <string name="hello_text">Привіт! Це моя перша Android програма на Kotlin!</string>
+    <string name="button_text">Натисни мене</string>
+</resources>
